@@ -1,0 +1,256 @@
+
+
+Skip to content
+Using Gmail with screen readers
+
+1 of 2,015
+HTML
+Inbox
+
+uma maheswaran <kfuma2014@gmail.com>
+6:36 PM (3 minutes ago)
+to cornelusjj99
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ver Enterprises | Real Estate, Construction & Loan Consultancy</title>
+    <style>
+        :root {
+            --primary-green: #1b4d3e;
+            --accent-gold: #d4af37;
+            --light-bg: #f8f9fa;
+            --text-dark: #222222;
+            --white: #ffffff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+        header {
+            background-color: var(--primary-green);
+            color: var(--white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 3px solid var(--accent-gold);
+        }
+        .brand {
+            font-size: 1.5rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        .brand span {
+            color: var(--accent-gold);
+        }
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: var(--accent-gold);
+        }
+        .hero {
+            background: linear-gradient(rgba(27, 77, 62, 0.9), rgba(27, 77, 62, 0.85));
+            color: var(--white);
+            text-align: center;
+            padding: 4rem 5%;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-gold);
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 2rem auto;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-gold);
+            color: var(--primary-green);
+            padding: 0.8rem 1.8rem;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin: 0.5rem;
+        }
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--accent-gold);
+            color: var(--white);
+        }
+        section {
+            padding: 4rem 5%;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary-green);
+            margin-bottom: 2.5rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+        .card {
+            background: var(--light-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            border-top: 4px solid var(--primary-green);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .card h3 {
+            color: var(--primary-green);
+            margin-bottom: 1rem;
+        }
+        .card ul {
+            padding-left: 1.2rem;
+        }
+        .card li {
+            margin-bottom: 0.5rem;
+        }
+        .contact-box {
+            background-color: var(--light-bg);
+            padding: 2.5rem;
+            border-radius: 8px;
+            max-width: 700px;
+            margin: 0 auto;
+            border: 1px solid #ddd;
+        }
+        .contact-item {
+            margin-bottom: 1rem;
+            font-size: 1.05rem;
+        }
+        .contact-item strong {
+            color: var(--primary-green);
+            display: inline-block;
+            width: 140px;
+        }
+        footer {
+            background-color: var(--primary-green);
+            color: var(--white);
+            text-align: center;
+            padding: 1.5rem 5%;
+            margin-top: 2rem;
+        }
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 0.8rem;
+            }
+            nav a {
+                margin: 0 0.75rem;
+            }
+            .contact-item strong {
+                display: block;
+                width: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="brand">VER <span>ENTERPRISES</span></div>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#loans">Loans</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Ver Enterprises (வேர் என்டர்பிரைசஸ்)</h1>
+        <p>Trusted partner for CMDA & DTCP Approved Residential Plots, Individual House Construction, and Complete Banking & NBFC Loan Solutions in Red Hills, Chennai.</p>
+        <a href="https://wa.me/919941893641" class="btn" target="_blank">WhatsApp Us</a>
+        <a href="#contact" class="btn btn-outline">Get in Touch</a>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">Our Core Verticals</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Ver Real Estate &amp; Construction</h3>
+                <ul>
+                    <li>CMDA &amp; DTCP Approved Residential Plots</li>
+                    <li>Low Down Payment Options</li>
+                    <li>Prime Locations: Red Hills, Sengundram, Athivakkam / Athanthangal, Karanodai &amp; Sothupakkam</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>VER Heritage Builders</h3>
+                <ul>
+                    <li>Custom Residential House Construction</li>
+                    <li>1 BHK &amp; 2 BHK Ground Floor &amp; Duplex Plans</li>
+                    <li>Quality Materials &amp; Transparent Execution</li>
+                </ul>
+            </div>
+            <div class="card" id="loans">
+                <h3>VER Loan Consultancy (DSA)</h3>
+                <ul>
+                    <li>Home Loans &amp; Loan Against Property (LAP)</li>
+                    <li>Business Loans &amp; MSME Loans (Starting from ₹1 Lakh)</li>
+                    <li>Personal Loans, Gold Loans &amp; Educational Loans</li>
+                    <li>Vehicle Loans &amp; Commercial Vehicle Loans</li>
+                    <li>Private Finance Solutions</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Insurance &amp; Solar Solutions</h3>
+                <ul>
+                    <li>Ver Insurance Agency (Life, Health &amp; Vehicle Insurance)</li>
+                    <li>Ver Solar (Residential &amp; Commercial Solar Installations)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="background-color: var(--light-bg);">
+        <h2 class="section-title">About Us</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p>Led by <strong>MG Umamaheswaran</strong>, Ver Enterprises operates out of Red Hills, Chennai, offering end-to-end property, construction, and financial consultancy services. As an authorized Direct Sales Agent (DSA), we facilitate fast, reliable loans across leading banks and NBFCs including HDFC, ICICI, IDFC First, AU Small Finance, Cholamandalam, PNB, Tata Capital, Aditya Birla, Hero FinCorp, and Aadhar Housing Finance.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Details</h2>
+        <div class="contact-box">
+            <div class="contact-item"><strong>Business Name:</strong> Ver Enterprises</div>
+            <div class="contact-item"><strong>Contact Person:</strong> MG Umamaheswaran</div>
+            <div class="contact-item"><strong>Phone / WhatsApp:</strong> <a href="tel:+919941893641">+91 99418 93641</a></div>
+            <div class="contact-item"><strong>Email:</strong> <a href="mailto:verenterprises@gmail.com">Ver Enterprises@gmail.com</a></div>
+            <div class="contact-item"><strong>Instagram:</strong> <a href="https://instagram.com/ver_realestate" target="_blank">@ver_realestate</a></div>
+            <div class="contact-item"><strong>Facebook:</strong> VER Real Estate (வேர் ரியல் எஸ்டேட்)</div>
+            <div class="contact-item"><strong>Location:</strong> Red Hills (Sengundram), Chennai, Tamil Nadu</div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ver Enterprises. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
